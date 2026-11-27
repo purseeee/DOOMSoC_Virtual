@@ -1,0 +1,34 @@
+DOOMSoC Virtual — license and attribution notices
+
+Original project contributions: Copyright (C) 2026 purseeee and contributors.
+Licensed under GNU GPL version 2 or, at your option, any later version.
+Distributed without warranty; see LICENSE for the complete terms.
+This grant does not override licenses or ownership of third-party material.
+
+DOOM / doomgeneric / Chocolate Doom
+Upstream: https://github.com/ozkl/doomgeneric
+License text: doomgeneric/LICENSE (GNU GPL version 2).
+Individual source notices specify their applicable terms, commonly GPL v2 or
+later. Existing id Software, Simon Howard and other contributor notices are
+retained. See also upstream README.TXT and source-file headers.
+This is a modified port, not an unmodified upstream release. Local changes
+through 2026-11-27 include the RISC-V platform implementation, bare-metal
+startup/linker/build support, C runtime integration and alignment-safe copies.
+The complete modified source is included in this source distribution.
+
+External build/runtime dependencies (not bundled binaries)
+SDL2: zlib license — https://www.libsdl.org/license.php
+Verilator: see https://github.com/verilator/verilator/blob/master/LICENSE
+picolibc: mixed permissive notices — https://github.com/picolibc/picolibc/blob/main/COPYING
+GCC/libgcc: applicable GPL terms and GCC Runtime Library Exception —
+https://www.gnu.org/licenses/gcc-exception-3.1.html
+Consult the licenses shipped with the versions you install. Distributing
+compiled artifacts requires satisfying the applicable dependencies' terms
+as well as the GPL corresponding-source requirements.
+
+Game assets and screenshots
+WAD game data and compiled binaries are excluded from this source upload.
+Obtain compatible game data separately under its own terms. DOOM artwork
+visible in docs/images belongs to its respective rights holders and is not
+relicensed under the software GPL. The supplied screenshots document the
+project in operation. DOOM is a trademark of its respective owner.

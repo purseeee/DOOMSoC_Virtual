@@ -1,0 +1,14 @@
+obj_dir*/
+tests/build/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.wad
+*.WAD
+*.log
+*.jou
+*.pb
+__pycache__/
